@@ -1,0 +1,74 @@
+{
+ "nouvelles": [
+  {
+   "date": "2026-12-26",
+   "titre": "Dirt Town Orolith 1.0",
+   "mod": "Dirt Town Orolith",
+   "version": "DT_O_1.0",
+   "texte": "Stage 5 s'appelle maintenant Dirt Town Orolith. À chaque ouverture, le launcher regarde sur GitHub s'il y a une nouvelle version, et l'installe d'un clic."
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Carburant, moteurs et feux",
+   "mod": "Tous les engins",
+   "version": "",
+   "texte": "Un nouveau mode fait consommer du gasoil aux engins, avec un plein qui dure de 1 min à 10 h. Achète une pompe, ou prends le plein d'urgence si tu es en panne loin de tout. Tu peux démarrer les moteurs toi-même avec la touche *, en laisser un tourner quand tu descends, et allumer ou éteindre les feux avec la touche $. Tout se règle avec Alt+P."
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Les saisons s'enchaînent",
+   "mod": "Jour, nuit et saisons",
+   "version": "",
+   "texte": "Été, automne, hiver sous la neige, puis printemps où elle fond, pendant que tu joues. La durée d'une saison se règle dans Jour, nuit et saisons."
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Deux mods de plus d'office",
+   "mod": "Piquets et Utilitaire",
+   "version": "",
+   "texte": "Piquets de nivellement avec vue drone, et nettoyage de la carte avec F4. Le tir des cartouches passe sur Alt+X, car X ouvre la vue drone."
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Tes engins dans le menu du jeu",
+   "mod": "Dirt Town Orolith",
+   "version": "0.2.0",
+   "texte": "Quatre décors au choix derrière le menu principal : Chantier, Carrière, Héliport et Route. Ils suivent la saison et l'heure que tu as réglées, et peuvent changer à chaque lancement."
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Plus d'images par seconde avec beaucoup d'engins",
+   "mod": "Tous les engins",
+   "version": "",
+   "texte": "Chaque engin a maintenant deux modèles allégés que le jeu prend tout seul quand il est loin. Avec 16 engins à l'écran, notre PC d'essai passe de 47 à 63 images par seconde."
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Le launcher se remplit",
+   "mod": "Launcher",
+   "version": "0.2.0",
+   "texte": "Une fiche par engin avec photo, chiffres, outils et toutes les commandes. Une page Performances. Une page Parties avec copies de secours. Et le launcher reprend tout seul la bonne version du jeu quand les mods en ont besoin."
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Des charges bien plus détaillées",
+   "mod": "Hélicoptères",
+   "version": "",
+   "texte": "Cage de levage, sanitaire de chantier, poteau électrique et explosif ont été entièrement redessinés : treillis, tôle larmée, manilles, isolateurs, plaques et étiquettes. Leur poids et leurs points d'accroche ne changent pas."
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Orolith Launcher arrive",
+   "mod": "Dirt Town Orolith",
+   "version": "0.1.0",
+   "texte": "Pelles, tombereaux et hélicoptères Orolith sont dans une version du jeu à part. Le jeu de base ne change pas. Cycle jour et nuit, saisons et couleurs des tenues se règlent dans le launcher."
+  },
+  {
+   "date": "2026-12-26",
+   "titre": "Un vrai menu pour l'enceinte de chantier",
+   "mod": "Enceinte de chantier",
+   "version": "2",
+   "texte": "Volume jusqu'à 200 %, choix de la station et du morceau, et une deuxième enceinte peut suivre la première."
+  }
+ ]
+}
