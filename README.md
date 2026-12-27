@@ -16,15 +16,20 @@ Windows peut afficher « Windows a protégé votre ordinateur », car le program
 
 - Pelles TB350R, P116, P116W et 40 t, avec leurs outils et l'écran de guidage SPHINX
 - Tombereaux T113, T140 et T180
-- Chat en jeu avec la touche Entrée, 31 commandes (`/aide`), admins et joueurs
+- Chat en jeu avec la touche Entrée, 34 commandes (`/aide`), admins et joueurs
 - Les mods de CZ9085, avec son accord : CZ Opti, Site Build, Concrete Works, enrobé, marquage routier
 - Un hélicoptère avec treuil et ses charges
 - Piquets de nivellement avec vue drone, et nettoyage de la carte
+- Pipeline : une ligne dessinée sur la carte, et les tuyaux de CZ se posent dans leur tranchée ou s'affichent en schéma (F4)
 - Un mode carburant : pompe à gasoil à acheter, plein d'urgence, menu des niveaux (Alt+P)
+- AdBlue au choix, et du pétrole sous la carte : foreuse, pompe à pétrole, raffinerie et pompe de station
+- Huit joueurs sur le même chantier
 - Démarrage des moteurs automatique ou à la main (touche *), et un moteur peut tourner sans toi
 - Feux allumés ou éteints quand tu veux (touche $)
 - Jour et nuit, et des saisons qui s'enchaînent avec de la neige en hiver
-- Tenues de chantier aux couleurs de ton choix
+- Tenues du jeu, tenues de chantier et tenue de ski, à mélanger et aux couleurs de ton choix
+- Tes mods de Nexus : glisse le zip dans le launcher
+- Launcher en français et en anglais
 - Une fiche par engin avec ses commandes, des copies de secours de tes parties
 
 ## Mises à jour
@@ -40,3 +45,4 @@ La radio et l'enceinte sont livrées sans morceaux. Pour écouter les tiens, cr�
 - Prévu pour la version publique de Dirt Town `8bc760ee0dcf`.
 - Aucun fichier du jeu n'est distribué : le launcher copie celui que tu possèdes.
 - Projet de fans, sans lien avec les créateurs de Dirt Town. Mod loader : Dirt Town Mod Loader, licence MIT.
+- Orolith Utilitaire est de Louka. Dear ImGui : licence MIT.

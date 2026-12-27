@@ -2,6 +2,41 @@
  "nouvelles": [
   {
    "date": "2026-12-27",
+   "titre": "Un pipeline dessiné sur la carte",
+   "mod": "Dirt Town Orolith",
+   "version": "DT_O_1.2",
+   "texte": "Dans le menu de l'utilitaire (F4), Pipeline ouvre une vue du dessus : trace ta ligne, choisis le tuyau de CZ et la profondeur. Les tuyaux se posent tout seuls dans leur tranchée et ne bougent plus, ou s'affichent en schéma pour les poser toi-même."
+  },
+  {
+   "date": "2026-12-27",
+   "titre": "Du pétrole sous la carte",
+   "mod": "Dirt Town Orolith",
+   "version": "DT_O_1.2",
+   "texte": "Huit gisements sont cachés sous chaque chantier. Sonde et fore avec la foreuse, pompe avec la pompe à balancier, puis vends le brut ou change-le en gasoil dans la raffinerie. Une pompe de station se place où tu veux, et l'AdBlue peut s'activer."
+  },
+  {
+   "date": "2026-12-27",
+   "titre": "Ta tenue, tes couleurs",
+   "mod": "Dirt Town Orolith",
+   "version": "DT_O_1.2",
+   "texte": "Les tenues du jeu, les nôtres et une tenue de ski se choisissent dans l'onglet Tenues. Change leurs couleurs ou mélange les pièces."
+  },
+  {
+   "date": "2026-12-27",
+   "titre": "À huit sur le même chantier",
+   "mod": "Dirt Town Orolith",
+   "version": "DT_O_1.2",
+   "texte": "Les parties acceptent maintenant huit joueurs, d'office."
+  },
+  {
+   "date": "2026-12-27",
+   "titre": "Tes mods de Nexus",
+   "mod": "Dirt Town Orolith",
+   "version": "DT_O_1.2",
+   "texte": "Glisse un zip dans l'onglet Mods et il se range tout seul. Le launcher parle aussi anglais : clique sur le drapeau en bas à gauche."
+  },
+  {
+   "date": "2026-12-27",
    "titre": "Dirt Town Orolith 1.1",
    "mod": "Dirt Town Orolith",
    "version": "DT_O_1.1",
