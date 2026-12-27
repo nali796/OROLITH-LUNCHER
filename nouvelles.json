@@ -1,6 +1,34 @@
 {
  "nouvelles": [
   {
+   "date": "2026-12-27",
+   "titre": "Dirt Town Orolith 1.1",
+   "mod": "Dirt Town Orolith",
+   "version": "DT_O_1.1",
+   "texte": "Le launcher ouvre maintenant directement une sauvegarde : bouton Reprendre sur l'accueil et sur chaque partie. Le menu du jeu prend les couleurs du launcher. Un plantage à l'ouverture d'un chantier depuis le menu est corrigé."
+  },
+  {
+   "date": "2026-12-27",
+   "titre": "Un chat, et des commandes",
+   "mod": "Chat et commandes",
+   "version": "",
+   "texte": "Appuie sur Entrée pour écrire, seul ou à plusieurs. /aide montre les 31 commandes : argent, carburant, heure, météo, saison, téléportation… L'hôte de la partie est admin et peut en nommer d'autres avec /admin. Les admins portent un costume d'entrepreneur."
+  },
+  {
+   "date": "2026-12-27",
+   "titre": "Plus d'images par seconde",
+   "mod": "Performances",
+   "version": "",
+   "texte": "Nouveau profil 200 images/s dans l'onglet Performances. Mesures sur notre PC (RX 5500 XT) : 280 images par seconde sur Flower Hill, 156 sur Valley avec beaucoup d'engins. En qualité haute, Quarry Valley passe de 23 à 60."
+  },
+  {
+   "date": "2026-12-27",
+   "titre": "Les mods de CZ9085",
+   "mod": "CZ9085",
+   "version": "",
+   "texte": "Avec son accord, ses mods arrivent dans leur propre rubrique : CZ Opti, Site Build, Concrete Works, enrobé et marquage routier. Merci à lui !"
+  },
+  {
    "date": "2026-12-26",
    "titre": "Dirt Town Orolith 1.0",
    "mod": "Dirt Town Orolith",

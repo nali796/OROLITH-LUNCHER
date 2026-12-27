@@ -16,6 +16,8 @@ Windows peut afficher « Windows a protégé votre ordinateur », car le program
 
 - Pelles TB350R, P116, P116W et 40 t, avec leurs outils et l'écran de guidage SPHINX
 - Tombereaux T113, T140 et T180
+- Chat en jeu avec la touche Entrée, 31 commandes (`/aide`), admins et joueurs
+- Les mods de CZ9085, avec son accord : CZ Opti, Site Build, Concrete Works, enrobé, marquage routier
 - Un hélicoptère avec treuil et ses charges
 - Piquets de nivellement avec vue drone, et nettoyage de la carte
 - Un mode carburant : pompe à gasoil à acheter, plein d'urgence, menu des niveaux (Alt+P)
